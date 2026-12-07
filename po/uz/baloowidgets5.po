@@ -1,0 +1,260 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: baloowidgets5\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-16 17:03+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/filemetadataprovider.cpp:202 src/filemetadataprovider.cpp:208
+#: src/filemetadataprovider.cpp:303 src/filemetadataprovider.cpp:306
+#, kde-format
+msgctxt "@item:intable"
+msgid "%1 item"
+msgid_plural "%1 items"
+msgstr[0] "%1 ta element"
+msgstr[1] "%1 ta element"
+
+#: src/filemetadataprovider.cpp:440 src/filemetadataprovider.cpp:457
+#, kde-format
+msgctxt "@label"
+msgid "Comment"
+msgstr "Izoh"
+
+#: src/filemetadataprovider.cpp:441
+#, kde-format
+msgctxt "@label"
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: src/filemetadataprovider.cpp:442
+#, kde-format
+msgctxt "@label"
+msgid "Accessed"
+msgstr "Kirilgan vaqti"
+
+#: src/filemetadataprovider.cpp:443
+#, kde-format
+msgctxt "@label"
+msgid "Modified"
+msgstr "Özgargan"
+
+#: src/filemetadataprovider.cpp:444
+#, kde-format
+msgctxt "@label"
+msgid "Owner"
+msgstr "Egasi"
+
+#: src/filemetadataprovider.cpp:445
+#, kde-format
+msgctxt "@label"
+msgid "Group"
+msgstr "Guruh"
+
+#: src/filemetadataprovider.cpp:446
+#, kde-format
+msgctxt "@label"
+msgid "Permissions"
+msgstr "Ruxsatlar"
+
+#: src/filemetadataprovider.cpp:447 src/filemetadataprovider.cpp:456
+#, kde-format
+msgctxt "@label"
+msgid "Rating"
+msgstr "Baho"
+
+#: src/filemetadataprovider.cpp:448
+#, kde-format
+msgctxt "@label"
+msgid "Size"
+msgstr "Ölçami"
+
+#: src/filemetadataprovider.cpp:449 src/filemetadataprovider.cpp:455
+#, kde-format
+msgctxt "@label"
+msgid "Tags"
+msgstr "Teglar"
+
+#: src/filemetadataprovider.cpp:450
+#, kde-format
+msgctxt "@label"
+msgid "Total Size"
+msgstr "Umumiy ölçam"
+
+#: src/filemetadataprovider.cpp:451
+#, kde-format
+msgctxt "@label"
+msgid "Hidden items"
+msgstr "Yaşirin elementlar"
+
+#: src/filemetadataprovider.cpp:452
+#, kde-format
+msgctxt "@label"
+msgid "Type"
+msgstr "Turi"
+
+#: src/filemetadataprovider.cpp:453
+#, kde-format
+msgctxt "@label"
+msgid "Link to"
+msgstr "Havola manzili"
+
+#: src/filemetadataprovider.cpp:454
+#, kde-format
+msgctxt "@label"
+msgid "Points to"
+msgstr "Körsatadigan manzil"
+
+#: src/filemetadataprovider.cpp:458
+#, kde-format
+msgctxt "@label"
+msgid "Downloaded From"
+msgstr "Yuklab olingan manzil"
+
+#: src/filemetadataprovider.cpp:459
+#, kde-format
+msgctxt "@label"
+msgid "Dimensions"
+msgstr "Ölçamlari"
+
+#: src/filemetadataprovider.cpp:460
+#, kde-format
+msgctxt "@label"
+msgid "GPS Location"
+msgstr "GPS joylaşuvi"
+
+#: src/filepropertiesplugin/baloofilepropertiesplugin.cpp:53
+#, kde-format
+msgctxt "Tab page with file meta data"
+msgid "&Details"
+msgstr "&Tafsilotlar"
+
+#: src/kcommentwidget.cpp:40
+#, kde-format
+msgctxt "accessible name for file metadata comment text box"
+msgid "Comment"
+msgstr "Izoh"
+
+#: src/kcommentwidget.cpp:53
+#, kde-format
+msgctxt "@action:button file metadata comment"
+msgid "Save Comment"
+msgstr "Izohni saqlaş"
+
+#: src/kedittagsdialog.cpp:36
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Tags"
+msgstr "Teglarni tahrirlaş"
+
+#: src/kedittagsdialog.cpp:36
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Tags"
+msgstr "Teglar qöşiş"
+
+#: src/kedittagsdialog.cpp:40
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/kedittagsdialog.cpp:50
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Configure which tags should be applied."
+msgstr "Qaysi teglar qöllanilişini sozlang."
+
+#: src/kedittagsdialog.cpp:64
+#, kde-format
+msgctxt "@label"
+msgid "Create new tag:"
+msgstr "Yangi teg yaratiş:"
+
+#: src/tagcheckbox.cpp:23
+#, kde-format
+msgctxt "accessible name for tag, %1 is the tag label"
+msgid "%1 tag"
+msgstr "%1 tegi"
+
+#. i18n: A tag is a keyword to add to files and folders for organization and to quickly find all items with the same tag later. "Everything" refers to
+#. files and folders, but this is obvious to the user because the user usually has tagged those items previously. This is about clicking a tag in the UI
+#. to show the list of items with the same tag %1.
+#: src/tagcheckbox.cpp:27
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show everything tagged “%1”"
+msgstr "“%1” tegi qöyilgan barça narsani körsatiş"
+
+#: src/tagsfileitemactionplugin/tagsfileitemaction.cpp:50
+#, kde-format
+msgid "Assign Tags"
+msgstr "Teglar biriktiriş"
+
+#: src/tagsfileitemactionplugin/tagsfileitemaction.cpp:84
+#, kde-format
+msgid "Edit tags..."
+msgstr "Teglarni tahrirlaş..."
+
+#: src/tagwidget.cpp:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Add tags…"
+msgstr "Teglar qöşiş…"
+
+#: src/tagwidget.cpp:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit tags…"
+msgstr "Teglarni tahrirlaş…"
+
+#: src/widgetfactory.cpp:62
+#, kde-format
+msgctxt "Latitude (South)"
+msgid "%1°S"
+msgstr "%1°J"
+
+#: src/widgetfactory.cpp:62
+#, kde-format
+msgctxt "Latitude (North)"
+msgid "%1°N"
+msgstr "%1°Ş"
+
+#: src/widgetfactory.cpp:63
+#, kde-format
+msgctxt "Longitude (West)"
+msgid "%1°W"
+msgstr "%1°Ğ"
+
+#: src/widgetfactory.cpp:63
+#, kde-format
+msgctxt "Longitude (East)"
+msgid "%1°E"
+msgstr "%1°Şq"
+
+#: src/widgetfactory.cpp:71
+#, kde-format
+msgctxt "@info:tooltip Show location in map viewer"
+msgid "Show location in %1"
+msgstr "Joylaşuvni %1 da körsatiş"
+
+#: src/widgetfactory.cpp:93
+#, kde-format
+msgctxt "width × height"
+msgid "%1 × %2"
+msgstr "%1 × %2"
+
+#: src/widgetfactory.cpp:286 src/widgetfactory.cpp:297
+#, kde-format
+msgctxt "String list separator"
+msgid ", "
+msgstr ", "
