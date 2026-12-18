@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: baloo-widgets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 17:03+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -51,7 +51,7 @@ msgstr "Pēdējā piekļuve"
 #, kde-format
 msgctxt "@label"
 msgid "Modified"
-msgstr "Modificēts"
+msgstr "Mainīts"
 
 #: src/filemetadataprovider.cpp:444
 #, kde-format
