@@ -14,6 +14,13 @@ class ExtractorTest : public QObject
     Q_OBJECT
 private Q_SLOTS:
     void test();
+    void testSeveralFilesInQueueOrder();
+    void testSlowFileIsSkipped();
+    void testPrioritizedFilesGoFirst();
+    void testCancelledFileIsNotReported();
+    void testMissingExtractorFailsLater();
+    void testNameWithNewline();
+    void testOlderExtractorWithoutBatch();
 };
 
 #endif // EXTRACTORTEST_H

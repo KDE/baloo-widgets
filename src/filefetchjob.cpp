@@ -22,6 +22,7 @@ FileFetchJob::FileFetchJob(const QStringList &urls, bool canEditAll, FileFetchJo
     , m_canEditAll(canEditAll)
     , m_useRealtime(useRealtime)
 {
+    connect(&m_extractor, &Private::OnDemandExtractor::fileExtracted, this, &FileFetchJob::slotFileExtracted);
 }
 
 void FileFetchJob::start()
@@ -37,7 +38,6 @@ void FileFetchJob::doStart()
     }
 
     for (const QString &filePath : std::as_const(m_urls)) {
-        bool extractorRunning = false;
         KFileMetaData::PropertyMultiMap fileProperties;
 
         // UseRealtimeIndexing::Fallback: try DB first, then filesystem
@@ -49,10 +49,7 @@ void FileFetchJob::doStart()
             fileProperties = file.properties();
             qCDebug(WIDGETS) << filePath << "DB properties:" << fileProperties;
         }
-        if (fileProperties.empty() && m_useRealtime != UseRealtimeIndexing::Disabled) {
-            extractorRunning = true;
-            m_extractor.process(filePath);
-        }
+        const bool extract = fileProperties.empty() && m_useRealtime != UseRealtimeIndexing::Disabled;
 
         QVariantMap prop;
         KFileMetaData::UserMetaData umd(filePath);
@@ -68,22 +65,44 @@ void FileFetchJob::doStart()
             m_canEditAll = QFileInfo(filePath).isWritable();
         }
 
-        if (extractorRunning) {
-            m_extractor.waitFinished();
-            fileProperties = m_extractor.properties();
-            qCDebug(WIDGETS) << filePath << "  properties:" << fileProperties;
+        if (!extract) {
+            prop.insert(Baloo::Private::toNamedVariantMap(fileProperties));
         }
-        prop.insert(Baloo::Private::toNamedVariantMap(fileProperties));
-
         m_data << prop;
+
+        if (extract) {
+            m_extractedIndexes[filePath].append(m_data.size() - 1);
+            ++m_extractionCount;
+            m_extractor.process(filePath);
+        }
     }
 
-    emitResult();
+    if (m_extractionCount == 0) {
+        emitResult();
+    }
+}
+
+void FileFetchJob::slotFileExtracted(const QString &filePath, const KFileMetaData::PropertyMultiMap &properties)
+{
+    auto it = m_extractedIndexes.find(filePath);
+    if (isFinished() || it == m_extractedIndexes.end()) {
+        return;
+    }
+    const qsizetype index = it->takeFirst();
+    if (it->isEmpty()) {
+        m_extractedIndexes.erase(it);
+    }
+    qCDebug(WIDGETS) << filePath << "  properties:" << properties;
+    m_data[index].insert(Baloo::Private::toNamedVariantMap(properties));
+
+    if (--m_extractionCount == 0) {
+        emitResult();
+    }
 }
 
 bool FileFetchJob::doKill()
 {
-    // Nothing to stop: deleting the job stops it.
+    // Deleting the job stops the extractor process.
     return true;
 }
 

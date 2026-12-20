@@ -9,6 +9,7 @@
 
 #include "ondemandextractor.h"
 #include <KJob>
+#include <QHash>
 #include <QVariantMap>
 
 namespace Baloo
@@ -36,10 +37,16 @@ private Q_SLOTS:
     void doStart();
 
 private:
+    void slotFileExtracted(const QString &filePath, const KFileMetaData::PropertyMultiMap &properties);
+
+private:
     QStringList m_urls;
     QList<QVariantMap> m_data;
     bool m_canEditAll;
     UseRealtimeIndexing m_useRealtime;
+    // Indexes in m_data of the files that the extractor has not reported yet.
+    QHash<QString, QList<qsizetype>> m_extractedIndexes;
+    qsizetype m_extractionCount = 0;
     Private::OnDemandExtractor m_extractor;
 };
 }
