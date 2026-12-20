@@ -47,7 +47,7 @@ int main(int argc, char **argv)
     out.open(stdout, QIODevice::WriteOnly);
     QDataStream stream(&out);
 
-    stream << result.properties();
+    writeProperties(stream, result.properties());
 
     return 0;
 }

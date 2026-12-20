@@ -42,8 +42,7 @@ void OnDemandExtractor::slotIndexedFile(int, QProcess::ExitStatus exitStatus)
     QByteArray data = m_process.readAllStandardOutput();
     QDataStream in(&data, QIODevice::ReadOnly);
 
-    m_properties.clear();
-    in >> m_properties;
+    m_properties = readProperties(in);
     Q_EMIT fileFinished(QProcess::NormalExit);
 }
 

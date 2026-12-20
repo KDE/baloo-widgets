@@ -22,7 +22,8 @@ void ExtractorTest::test()
     extractor.process(fileUrl);
     QVERIFY(extractor.waitFinished());
 
-    auto data = extractor.properties();
+    // Storing the map in a QVariant instantiates its stream operators in this file as well.
+    auto data = QVariant::fromValue(extractor.properties()).value<KFileMetaData::PropertyMultiMap>();
 
     QCOMPARE(data.value(Property::Channels).toInt(), 2);
     QCOMPARE(data.value(Property::SampleRate).toInt(), 44100);
