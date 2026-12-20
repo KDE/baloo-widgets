@@ -29,6 +29,9 @@ public:
 
     void start() override;
 
+protected:
+    bool doKill() override;
+
 private Q_SLOTS:
     void doStart();
 

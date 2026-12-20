@@ -31,6 +31,11 @@ void FileFetchJob::start()
 
 void FileFetchJob::doStart()
 {
+    // A job killed before it started is deleted later.
+    if (isFinished()) {
+        return;
+    }
+
     for (const QString &filePath : std::as_const(m_urls)) {
         bool extractorRunning = false;
         KFileMetaData::PropertyMultiMap fileProperties;
@@ -74,6 +79,12 @@ void FileFetchJob::doStart()
     }
 
     emitResult();
+}
+
+bool FileFetchJob::doKill()
+{
+    // Nothing to stop: deleting the job stops it.
+    return true;
 }
 
 QList<QVariantMap> Baloo::FileFetchJob::data() const

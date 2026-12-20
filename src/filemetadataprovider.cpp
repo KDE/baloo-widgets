@@ -164,6 +164,10 @@ public Q_SLOTS:
 
 void FileMetaDataProviderPrivate::slotFileFetchFinished(KJob *job)
 {
+    // A cancelled job, or one that a newer job replaced, also finishes.
+    if (job != m_fetchJob) {
+        return;
+    }
     auto fetchJob = static_cast<FileFetchJob *>(job);
     QList<QVariantMap> files = fetchJob->data();
 
