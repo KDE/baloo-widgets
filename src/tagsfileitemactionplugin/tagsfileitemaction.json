@@ -45,6 +45,7 @@
                 "Name[ta]": "நிக்கோலஸ் ஃபெல்லா",
                 "Name[tr]": "Nicolas Fella",
                 "Name[uk]": "Nicolas Fella",
+                "Name[uz]": "Nicolas Fella",
                 "Name[zh_CN]": "Nicolas Fella",
                 "Name[zh_TW]": "Nicolas Fella"
             }
@@ -93,6 +94,7 @@
         "Description[ta]": "குறிச்சொற்களை மாற்று",
         "Description[tr]": "Dosya künyelerini değiştirin",
         "Description[uk]": "Зміна міток файлів",
+        "Description[uz]": "Fayl teglarini özgartiriş",
         "Description[zh_CN]": "更改文件标签",
         "Description[zh_TW]": "變更檔案標籤",
         "Icon": "tag",
@@ -133,6 +135,7 @@
         "Name[tr]": "Künyeler Ata",
         "Name[ug]": "بەلگە تەقسىملە",
         "Name[uk]": "Призначення міток",
+        "Name[uz]": "Teglar biriktiriş",
         "Name[zh_CN]": "分配标签",
         "Name[zh_TW]": "指定標籤",
         "ServiceTypes": [
