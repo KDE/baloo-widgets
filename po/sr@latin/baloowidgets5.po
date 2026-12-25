@@ -1,12 +1,13 @@
 # Translation of baloowidgets5.po into Serbian.
-# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2013, 2014, 2015, 2016, 2017.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: baloowidgets5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 17:03+0000\n"
-"PO-Revision-Date: 2017-09-09 22:51+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 21:10+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
@@ -24,151 +25,145 @@ msgstr ""
 msgctxt "@item:intable"
 msgid "%1 item"
 msgid_plural "%1 items"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 stavka"
+msgstr[1] "%1 stavke"
+msgstr[2] "%1 stavki"
+msgstr[3] "1 stavka"
 
 #: src/filemetadataprovider.cpp:440 src/filemetadataprovider.cpp:457
 #, kde-format
 msgctxt "@label"
 msgid "Comment"
-msgstr ""
+msgstr "komentar"
 
 #: src/filemetadataprovider.cpp:441
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Create new tag:"
+#, kde-format
 msgctxt "@label"
 msgid "Created"
-msgstr "Napravi novu oznaku:"
+msgstr "stvoreno"
 
 #: src/filemetadataprovider.cpp:442
 #, kde-format
 msgctxt "@label"
 msgid "Accessed"
-msgstr ""
+msgstr "pristupljeno"
 
 #: src/filemetadataprovider.cpp:443
 #, kde-format
 msgctxt "@label"
 msgid "Modified"
-msgstr ""
+msgstr "izmenjeno"
 
 #: src/filemetadataprovider.cpp:444
 #, kde-format
 msgctxt "@label"
 msgid "Owner"
-msgstr ""
+msgstr "vlasnik"
 
 #: src/filemetadataprovider.cpp:445
 #, kde-format
 msgctxt "@label"
 msgid "Group"
-msgstr ""
+msgstr "grupa"
 
 #: src/filemetadataprovider.cpp:446
 #, kde-format
 msgctxt "@label"
 msgid "Permissions"
-msgstr ""
+msgstr "dozvole"
 
 #: src/filemetadataprovider.cpp:447 src/filemetadataprovider.cpp:456
 #, kde-format
 msgctxt "@label"
 msgid "Rating"
-msgstr ""
+msgstr "ocena"
 
 #: src/filemetadataprovider.cpp:448
 #, kde-format
 msgctxt "@label"
 msgid "Size"
-msgstr ""
+msgstr "veličina"
 
 #: src/filemetadataprovider.cpp:449 src/filemetadataprovider.cpp:455
 #, kde-format
 msgctxt "@label"
 msgid "Tags"
-msgstr ""
+msgstr "oznake"
 
 #: src/filemetadataprovider.cpp:450
 #, kde-format
 msgctxt "@label"
 msgid "Total Size"
-msgstr ""
+msgstr "ukupna veličina"
 
 #: src/filemetadataprovider.cpp:451
 #, kde-format
 msgctxt "@label"
 msgid "Hidden items"
-msgstr ""
+msgstr "skrivene stavke"
 
 #: src/filemetadataprovider.cpp:452
 #, kde-format
 msgctxt "@label"
 msgid "Type"
-msgstr ""
+msgstr "tip"
 
 #: src/filemetadataprovider.cpp:453
 #, kde-format
 msgctxt "@label"
 msgid "Link to"
-msgstr ""
+msgstr "veza do"
 
 #: src/filemetadataprovider.cpp:454
 #, kde-format
 msgctxt "@label"
 msgid "Points to"
-msgstr ""
+msgstr "pokazuje na"
 
 #: src/filemetadataprovider.cpp:458
 #, kde-format
 msgctxt "@label"
 msgid "Downloaded From"
-msgstr ""
+msgstr "preuzeto sa"
 
 #: src/filemetadataprovider.cpp:459
 #, kde-format
 msgctxt "@label"
 msgid "Dimensions"
-msgstr ""
+msgstr "dimenzije"
 
 #: src/filemetadataprovider.cpp:460
 #, kde-format
 msgctxt "@label"
 msgid "GPS Location"
-msgstr ""
+msgstr "GPS lokacija"
 
 #: src/filepropertiesplugin/baloofilepropertiesplugin.cpp:53
 #, kde-format
 msgctxt "Tab page with file meta data"
 msgid "&Details"
-msgstr ""
+msgstr "&Detalji"
 
 #: src/kcommentwidget.cpp:40
 #, kde-format
 msgctxt "accessible name for file metadata comment text box"
 msgid "Comment"
-msgstr ""
+msgstr "Komentar"
 
 #: src/kcommentwidget.cpp:53
 #, kde-format
 msgctxt "@action:button file metadata comment"
 msgid "Save Comment"
-msgstr ""
+msgstr "Sačuvaj komentar"
 
 #: src/kedittagsdialog.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Add Tags"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit Tags"
-msgstr "Dodavanje oznaka"
+msgstr "Uređivanje oznaka"
 
 #: src/kedittagsdialog.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Add Tags"
+#, kde-format
 msgctxt "@title:window"
 msgid "Add Tags"
 msgstr "Dodavanje oznaka"
@@ -176,18 +171,16 @@ msgstr "Dodavanje oznaka"
 #: src/kedittagsdialog.cpp:40
 #, kde-format
 msgid "Save"
-msgstr ""
+msgstr "Sačuvaj"
 
 #: src/kedittagsdialog.cpp:50
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Configure which tags should be applied."
-msgstr ""
+msgstr "Podesite koje oznake treba primeniti."
 
 #: src/kedittagsdialog.cpp:64
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Create new tag:"
+#, kde-format
 msgctxt "@label"
 msgid "Create new tag:"
 msgstr "Napravi novu oznaku:"
@@ -196,7 +189,7 @@ msgstr "Napravi novu oznaku:"
 #, kde-format
 msgctxt "accessible name for tag, %1 is the tag label"
 msgid "%1 tag"
-msgstr ""
+msgstr "Oznaka %1"
 
 #. i18n: A tag is a keyword to add to files and folders for organization and to quickly find all items with the same tag later. "Everything" refers to
 #. files and folders, but this is obvious to the user because the user usually has tagged those items previously. This is about clicking a tag in the UI
@@ -205,88 +198,68 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show everything tagged “%1”"
-msgstr ""
+msgstr "Prikaži sve što je označeno oznakom „%1“"
 
 #: src/tagsfileitemactionplugin/tagsfileitemaction.cpp:50
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Add Tags"
+#, kde-format
 msgid "Assign Tags"
-msgstr "Dodavanje oznaka"
+msgstr "Dodeli oznake"
 
 #: src/tagsfileitemactionplugin/tagsfileitemaction.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Add Tags"
+#, kde-format
 msgid "Edit tags..."
-msgstr "Dodavanje oznaka"
+msgstr "Uredi oznake..."
 
 #: src/tagwidget.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Add Tags"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add tags…"
-msgstr "Dodavanje oznaka"
+msgstr "Dodaj oznake…"
 
 #: src/tagwidget.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Add Tags"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit tags…"
-msgstr "Dodavanje oznaka"
+msgstr "Uredi oznake…"
 
 #: src/widgetfactory.cpp:62
 #, kde-format
 msgctxt "Latitude (South)"
 msgid "%1°S"
-msgstr ""
+msgstr "%1°J"
 
 #: src/widgetfactory.cpp:62
 #, kde-format
 msgctxt "Latitude (North)"
 msgid "%1°N"
-msgstr ""
+msgstr "%1°S"
 
 #: src/widgetfactory.cpp:63
 #, kde-format
 msgctxt "Longitude (West)"
 msgid "%1°W"
-msgstr ""
+msgstr "%1°Z"
 
 #: src/widgetfactory.cpp:63
 #, kde-format
 msgctxt "Longitude (East)"
 msgid "%1°E"
-msgstr ""
+msgstr "%1°I"
 
 #: src/widgetfactory.cpp:71
 #, kde-format
 msgctxt "@info:tooltip Show location in map viewer"
 msgid "Show location in %1"
-msgstr ""
+msgstr "Prikaži lokaciju u programu %1"
 
 #: src/widgetfactory.cpp:93
 #, kde-format
 msgctxt "width × height"
 msgid "%1 × %2"
-msgstr ""
+msgstr "%1 × %2"
 
 #: src/widgetfactory.cpp:286 src/widgetfactory.cpp:297
 #, kde-format
 msgctxt "String list separator"
 msgid ", "
-msgstr ""
-
-#, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Create new tag:"
-#~ msgid "Create New..."
-#~ msgstr "Napravi novu oznaku:"
-
-#, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Create new tag:"
-#~ msgid "New tag:"
-#~ msgstr "Napravi novu oznaku:"
+msgstr ", "
